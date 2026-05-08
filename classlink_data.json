@@ -1,0 +1,14 @@
+{
+  "students": [
+    {
+      "name": "Narek",
+      "email": "yeghiazaryannarek32@gmail.com",
+      "password": "12345678",
+      "grade": "10",
+      "classRoom": "AI-1",
+      "createdAt": "2026-05-05T13:28:46.597816"
+    }
+  ],
+  "teachers": [],
+  "attendance": []
+}
